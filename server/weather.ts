@@ -148,22 +148,51 @@ export async function fetchDistrictWeather(
   url.searchParams.set('timezone', 'Asia/Kolkata');
   url.searchParams.set('forecast_days', '7');
 
-  try {
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 7000);
-    const resp = await fetch(url.toString(), { signal: controller.signal });
-    clearTimeout(timer);
+  
+try {
+  const controller = new AbortController();
 
-    if (!resp.ok) {
-      return {
-        available: false,
-        state: stateName,
-        district: coords.name,
-        districtHi: coords.nameHi,
-        source: 'Open-Meteo API',
-        message: 'Live weather data temporarily unavailable from upstream provider.',
-      };
-    }
+  const timer = setTimeout(
+    () => controller.abort(),
+    15000
+  );
+
+  let resp: Response;
+
+  try {
+    resp = await fetch(url.toString(), {
+      signal: controller.signal
+    });
+  } finally {
+    clearTimeout(timer);
+  }
+
+  if (!resp.ok) {
+    const errorBody = await resp.text();
+
+    console.error("Open-Meteo API Error:", {
+      status: resp.status,
+      statusText: resp.statusText,
+      body: errorBody,
+      url: url.toString()
+    });
+
+    return {
+      available: false,
+      state: stateName,
+      district: coords.name,
+      districtHi: coords.nameHi,
+      source: "Open-Meteo API",
+      message:
+        "Live weather data temporarily unavailable from upstream provider."
+    };
+  }
+
+  
+
+  // Keep the remaining existing weather processing
+  // code below this line unchanged.
+
 
     const raw = await resp.json() as any;
     const current = raw.current || {};
