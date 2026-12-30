@@ -1,0 +1,1580 @@
+# KisanOne – AI-Powered Smart Agriculture Platform
+
+Act as a senior software architect, full-stack developer, AI engineer, UI/UX designer, agricultural technology expert, and startup product manager.
+
+Build a complete, modern, scalable, production-ready website and digital platform named **KisanOne**.
+
+KisanOne is an AI-powered agriculture super app designed to help Indian farmers manage farming activities, sell crops, discover buyers, access agricultural services, receive AI-based guidance, and find government schemes, loans, insurance, transportation, storage, and equipment rentals.
+
+The platform must be designed primarily for Indian farmers, starting with Bihar, India, and eventually expanding across India.
+
+The platform must support Hindi and English, work exceptionally well on mobile phones, and be simple enough for farmers who are not technically advanced.
+
+---
+
+# 1. BRAND IDENTITY
+
+Brand name: KisanOne
+
+Tagline:
+"किसान की खेती, व्यापार और सेवाएं — सब एक जगह।"
+
+English tagline:
+"Everything a farmer needs, all in one place."
+
+Brand mission:
+Empower farmers through technology, AI, transparent markets, digital services, and easier access to buyers and agricultural resources.
+
+Brand personality:
+
+- Trustworthy
+- Rural-friendly
+- Modern
+- Helpful
+- Transparent
+- Affordable
+- Farmer-first
+
+Design a professional logo for KisanOne featuring an agriculture-inspired symbol with a modern technology identity.
+
+Color palette:
+
+- Primary: Deep agricultural green
+- Secondary: Leaf green
+- Background: Warm white
+- Accent: Golden yellow
+- Text: Dark charcoal
+
+Use professional typography, clean cards, soft shadows, rounded corners, attractive icons, responsive layouts, and smooth but lightweight animations.
+
+Avoid excessive animations and complicated layouts.
+
+---
+
+# 2. TECHNOLOGY STACK
+
+Frontend:
+
+- React.js
+- Vite
+- Tailwind CSS
+- React Router
+- Lucide React
+- Recharts
+- React Query/TanStack Query
+- React Hook Form
+- Zod validation
+
+Backend:
+
+- Node.js
+- Express.js
+- REST API
+- MongoDB Atlas
+- Mongoose
+
+Authentication:
+
+- Mobile number authentication
+- OTP verification
+- Secure JWT authentication
+- Role-based access control
+- Secure sessions or refresh-token handling
+
+AI:
+
+- Gemini API or another configurable AI provider
+- AI image analysis for crop disease detection
+- Hindi and English chatbot
+- AI recommendations
+- Voice input and text-to-speech where supported
+
+Storage:
+
+- Cloudinary for crop images, profile photos, documents, and uploads
+
+Maps:
+
+- Google Maps, Mapbox, or OpenStreetMap integration
+
+Notifications:
+
+- WhatsApp integration
+- SMS
+- Email
+- In-app notifications
+
+Deployment:
+
+- Frontend: Vercel
+- Backend: Render or another production Node.js provider
+- Database: MongoDB Atlas
+
+All API keys and credentials must be stored in environment variables.
+
+---
+
+# 3. USER ROLES
+
+Create four user roles:
+
+1. Farmer
+2. Buyer
+3. Service Provider
+4. Admin
+
+## Farmer
+
+Can:
+
+- Manage profile
+- Add crop listings
+- View crop market
+- Connect with buyers
+- Request transportation
+- Book storage
+- Rent equipment
+- Access AI Crop Doctor
+- Use AI Kisan Assistant
+- View weather alerts
+- Discover loans and insurance
+- Explore government schemes
+- Manage orders
+- Track expenses and sales
+- Receive notifications
+
+## Buyer
+
+Can:
+
+- Browse crops
+- Search farmers
+- Contact farmers
+- Send offers
+- Create crop requirements
+- Manage orders
+- Track purchases
+- Save favorite listings
+
+## Service Provider
+
+Can:
+
+- Register as a transporter
+- Register as a storage provider
+- Register as equipment rental provider
+- Create service listings
+- Manage bookings
+- Set prices
+- Update availability
+- Manage customers
+- Track earnings and requests
+
+## Admin
+
+Can:
+
+- Manage all users
+- Verify farmers and providers
+- Approve listings
+- Manage crop categories
+- Manage service categories
+- Review AI activity
+- Manage complaints
+- Manage platform content
+- Manage government schemes
+- Manage market data
+- View analytics
+- Manage notifications
+- Configure platform settings
+
+Never allow users to assign themselves admin permissions.
+
+---
+
+# 4. FARMER DASHBOARD – CENTRAL HUB
+
+Build a complete farmer dashboard with a responsive sidebar and dashboard overview.
+
+Desktop:
+
+- Sidebar navigation
+- Top navbar
+- Search bar
+- Notification bell
+- Language selector
+- Profile menu
+- Main dashboard content
+
+Mobile:
+
+- Mobile-friendly navigation
+- Bottom navigation for primary features
+- Responsive cards
+- Large touch-friendly buttons
+- Easy Hindi navigation
+- Floating AI Assistant button
+
+## Dashboard Overview
+
+Show these widgets:
+
+- Welcome message with farmer name
+- Farmer profile completion
+- Weather today
+- Temperature
+- Rain probability
+- Humidity
+- Wind speed
+- Weather alerts
+- Active crop listings
+- Buyer enquiries
+- Orders
+- Pending bookings
+- Crop health alerts
+- Today's market prices
+- Recent notifications
+- Farming calendar
+- Quick actions
+
+Quick actions:
+
+- Add Crop
+- Scan Crop Disease
+- Ask AI Kisan
+- Check Market Prices
+- Find Buyers
+- Book Transport
+- Find Storage
+- Rent Equipment
+- Apply for Scheme
+
+Add personalized dashboard widgets based on the farmer's location, crops, season, and activity.
+
+---
+
+# 5. AI CROP DOCTOR
+
+Build a powerful AI Crop Doctor feature.
+
+## User flow
+
+1. Farmer opens AI Crop Doctor.
+2. Farmer selects crop.
+3. Farmer uploads a crop image.
+4. Farmer selects symptoms or describes the problem.
+5. AI analyzes the image and symptoms.
+6. AI returns a detailed but easy-to-understand report in Hindi or English.
+
+## Features
+
+- Image upload
+- Camera capture on mobile
+- Crop selection
+- Crop growth-stage selection
+- Symptom selection
+- AI image analysis
+- Possible disease identification
+- Pest identification
+- Nutrient deficiency identification
+- Disease severity estimation
+- Confidence score where technically supported
+- Recommended next steps
+- Prevention methods
+- Irrigation recommendations
+- Soil-care suggestions
+- Treatment guidance
+- Follow-up questions
+- Save diagnosis history
+- Download report
+- Share report
+
+## AI report
+
+Display:
+
+- Crop name
+- Detected problem
+- Possible cause
+- Severity
+- Symptoms detected
+- Recommended treatment
+- Prevention steps
+- Follow-up care
+- When to consult an agricultural expert
+
+Use simple Hindi and explain technical words.
+
+IMPORTANT:
+AI diagnosis must be presented as an estimate, not a guaranteed medical-style diagnosis for plants.
+
+Do not make unsafe pesticide recommendations.
+
+When recommending chemicals:
+
+- Use approved and locally appropriate products only when verified.
+- Include label-following and safety precautions.
+- Avoid unsupported dosage claims.
+- Encourage consultation with agricultural experts when uncertain.
+- Provide non-chemical prevention methods whenever appropriate.
+
+Include an expert consultation option for cases the AI cannot confidently evaluate.
+
+Store crop diagnoses securely in the database.
+
+---
+
+# 6. WEATHER AI AND FARMING ALERTS
+
+Create a weather and agriculture intelligence module.
+
+## Weather dashboard
+
+Show:
+
+- Current temperature
+- Feels-like temperature
+- Humidity
+- Wind
+- Rainfall
+- Rain probability
+- UV information if available
+- Seven-day forecast
+- Hourly forecast
+
+## Farming alerts
+
+Generate useful alerts:
+
+- Heavy rain
+- Heatwave
+- Cold wave
+- Frost risk
+- Strong winds
+- Drought conditions
+- Irrigation recommendations
+- Harvest timing warnings
+- Crop spraying weather warnings
+- Pest-risk alerts where reliable data supports them
+
+## AI weather recommendations
+
+Based on:
+
+- Farmer location
+- Crop type
+- Crop growth stage
+- Weather forecast
+
+Generate recommendations such as:
+
+- Irrigation today or postpone
+- Avoid pesticide spraying before rain
+- Harvest before expected heavy rainfall
+- Protect seedlings from temperature changes
+- Prepare drainage during heavy rainfall
+-
+
+Include:
+
+- Farmer alert notifications
+- Hindi explanations
+- Severity labels
+- Alert history
+
+Use a real weather API.
+
+Never fabricate live weather data.
+
+---
+
+# 7. MARKET INTELLIGENCE
+
+Build a market intelligence system that helps farmers understand where and how they can sell their crops.
+
+## Features
+
+- Live or latest available mandi prices
+- Crop-wise price comparison
+- Market-wise price comparison
+- District-wise prices
+- State-wise prices
+- Minimum price
+- Maximum price
+- Modal price
+- Price history
+- Price trend charts
+- Daily, weekly, and monthly comparisons
+- Crop demand information where reliable data exists
+- Buyer listings
+- Nearby buyers
+- Bulk buyers
+- Wholesale markets
+- Retail buyers
+
+## Supported initial crops
+
+- Tomato
+- Cauliflower
+- Potato
+- Peas
+
+Make the system expandable to:
+
+- Rice
+- Wheat
+- Maize
+- Onion
+- Mustard
+- Fruits
+- Other vegetables
+- Pulses
+- Oilseeds
+
+## Price comparison
+
+Allow farmers to compare:
+
+- Local mandi
+- Nearby mandis
+- Buyer offers
+- Platform listings
+
+Show:
+
+- Market name
+- Distance
+- Latest price
+- Price update date
+- Data source
+- Trend
+
+Provide a map showing nearby markets.
+
+## AI Market Advisor
+
+Allow farmers to ask:
+
+- Where can I get a better price?
+- What is the current market price of tomatoes?
+- Which nearby market has the highest price?
+- Should I sell today or wait?
+- What markets are buying cauliflower?
+
+The AI should answer only using available verified data.
+
+Do not guarantee future prices.
+
+---
+
+# 8. AGRICULTURAL MARKETPLACE
+
+Build a complete farmer-to-buyer marketplace.
+
+## Farmer listings
+
+Farmers can publish:
+
+- Crop name
+- Crop photos
+- Available quantity
+- Quantity unit
+- Expected price
+- Harvest date
+- Quality
+- Location
+- Pickup location
+- Description
+- Availability
+- Listing expiry date
+
+## Marketplace features
+
+- Search
+- Filters
+- Sort
+- Crop category
+- Price
+- Quantity
+- Location
+- Quality
+- Harvest date
+- Distance
+- Farmer verification badge
+- Save listing
+- Share listing
+- Contact farmer
+- Send enquiry
+- Make offer
+
+## Buyer functionality
+
+Buyers can:
+
+- Search crops
+- Browse farmers
+- Send enquiries
+- Submit offers
+- Post crop requirements
+- Negotiate prices
+- Confirm orders
+- Track orders
+- View purchase history
+
+## Farmer functionality
+
+Farmers can:
+
+- Manage listings
+- View enquiries
+- Accept offers
+- Reject offers
+- Counter-offer
+- Confirm orders
+- Update order status
+- View buyer details when appropriate
+
+Initially, farmer and buyer payments should be handled directly by the two parties.
+
+Do not pretend that payment is verified if the platform does not verify it.
+
+---
+
+# 9. TRANSPORT BOOKING
+
+Create an agricultural transport marketplace.
+
+Farmers can find transportation for their crops.
+
+## Vehicle types
+
+- Tractor trolley
+- Pickup truck
+- Mini truck
+- Truck
+- Refrigerated vehicle
+- Other agricultural transport
+
+## Features
+
+- Enter pickup location
+- Enter destination
+- Crop type
+- Quantity
+- Required date
+- Vehicle type
+- Search transport providers
+- Compare prices
+- Provider ratings
+- Vehicle details
+- Availability
+- Booking requests
+- Booking confirmation
+- Cancellation
+- Transport status tracking
+- Driver contact where appropriate
+
+## Transporter dashboard
+
+Transport providers can:
+
+- Register
+- Add vehicles
+- Upload vehicle documents
+- Set service areas
+- Set pricing
+- Set availability
+- Accept bookings
+- Reject bookings
+- Update trip status
+
+Booking statuses:
+
+- Requested
+- Accepted
+- Driver assigned
+- Pickup completed
+- In transit
+- Delivered
+- Cancelled
+
+Show estimated prices only when based on real provider data or clearly labelled estimates.
+
+---
+
+# 10. STORAGE AND COLD STORAGE BOOKING
+
+Build a storage discovery and booking system.
+
+## Storage categories
+
+- Cold storage
+- Warehouse
+- Grain storage
+- Vegetable storage
+- Fruit storage
+- Short-term storage
+- Long-term storage
+
+## Features
+
+- Search nearby storage
+- Map view
+- Provider profile
+- Capacity
+- Available space
+- Storage type
+- Location
+- Price
+- Minimum booking
+- Storage duration
+- Crop compatibility
+- Facilities
+- Reviews
+- Booking request
+- Booking confirmation
+- Cancellation
+- Storage history
+
+## Storage providers
+
+Providers can:
+
+- Register
+- Add storage facilities
+- Add capacity
+- Set pricing
+- Update available space
+- Manage bookings
+- Accept/reject requests
+- Manage inventory
+
+Do not show unverified capacity as guaranteed availability.
+
+---
+
+# 11. LOAN AND INSURANCE ASSISTANCE
+
+Build a financial assistance information and application-support section.
+
+## Loan services
+
+Show information about:
+
+- Kisan Credit Card (KCC)
+- Agriculture loans
+- Crop loans
+- Equipment loans
+- Government-supported schemes
+- Bank agricultural products
+
+## Insurance
+
+Show information about:
+
+- Crop insurance
+- PMFBY where applicable
+- Weather-related insurance
+- Agricultural asset insurance
+- Other verified schemes
+
+## Features
+
+- Scheme discovery
+- Eligibility questionnaire
+- Document checklist
+- Application guidance
+- Important deadlines
+- Official links
+- Nearby bank information
+- Application assistance request
+- Track assistance request
+
+## Eligibility checker
+
+Collect only the necessary information to provide preliminary guidance.
+
+Show:
+
+- Possible eligibility
+- Documents required
+- Next steps
+- Official application links
+
+Clearly explain:
+
+KisanOne does not approve loans or insurance.
+
+Applications are decided by the respective bank, insurer, or government authority.
+
+Never guarantee approval.
+
+Do not collect unnecessary sensitive financial or identity information.
+
+Use verified government and financial institution sources.
+
+---
+
+# 12. EQUIPMENT RENTAL MARKETPLACE
+
+Build an equipment rental system for farmers who cannot afford to purchase expensive machinery.
+
+## Equipment categories
+
+- Tractor
+- Rotavator
+- Cultivator
+- Plough
+- Harvester
+- Seeder
+- Sprayer
+- Thresher
+- Drone spraying services
+- Water pump
+- Agricultural tools
+
+## Features
+
+- Search equipment
+- Location
+- Equipment photos
+- Owner/provider details
+- Hourly pricing
+- Daily pricing
+- Availability calendar
+- Equipment specifications
+- Booking request
+- Booking confirmation
+- Rental duration
+- Operator availability
+- Cancellation policy
+- Ratings
+- Rental history
+
+## Equipment provider dashboard
+
+Providers can:
+
+- Register equipment
+- Upload images
+- Set rates
+- Add availability
+- Manage bookings
+- Accept/reject requests
+- Update equipment status
+
+---
+
+# 13. AI KISAN ASSISTANT
+
+Create an intelligent agriculture chatbot available throughout the platform.
+
+## Interface
+
+Floating AI assistant button.
+
+Clicking opens a chat interface.
+
+Support:
+
+- Text input
+- Voice input
+- Speech-to-text
+- Text-to-speech
+- Hindi
+- English
+- Hinglish
+- Chat history
+- Suggested questions
+- Image attachment
+- Crop context
+- Location context with user permission
+
+## Example questions
+
+- मेरी टमाटर की फसल में पत्तियां पीली हो रही हैं।
+- आज सिंचाई करनी चाहिए?
+- गेहूं की बुवाई कब करें?
+- टमाटर का बाजार भाव क्या है?
+- कौन सा खाद उपयोग करना चाहिए?
+- मेरी फसल बेचने के लिए खरीदार कैसे ढूंढूं?
+- बिहार में कृषि की कौन-कौन सी सरकारी योजना है?
+- मेरा नजदीकी cold storage कहां है?
+- ट्रैक्टर किराए पर कैसे मिलेगा?
+- बारिश होने वाली है, मुझे क्या करना चाहिए?
+
+## AI assistant capabilities
+
+- Crop guidance
+- Irrigation guidance
+- Fertilizer education
+- Pest prevention
+- Weather-based suggestions
+- Market assistance
+- Buyer discovery
+- Government scheme guidance
+- Equipment discovery
+- Storage discovery
+- Transport assistance
+- Platform support
+
+## AI safety
+
+- Clearly identify AI-generated advice.
+- Never fabricate government schemes.
+- Use verified information where possible.
+- Do not guarantee crop outcomes.
+- Recommend KVK or agriculture experts for serious issues.
+- Avoid unsafe chemical advice.
+- Ask clarifying questions when crop, location, or symptoms are unclear.
+
+Store chat history with appropriate privacy controls.
+
+---
+
+# 14. GOVERNMENT SCHEME DISCOVERY
+
+Create a dedicated government scheme discovery module.
+
+Features:
+
+- Central government schemes
+- Bihar state agricultural schemes
+- Subsidies
+- Equipment subsidies
+- Irrigation schemes
+- Farmer welfare schemes
+- Insurance
+- Loan programs
+- Training programs
+- FPO schemes
+
+Each scheme page should contain:
+
+- Scheme name
+- Description
+- Eligibility
+- Benefits
+- Documents required
+- Application process
+- Application deadline if applicable
+- Official source
+- Last verified date
+- Application link
+
+Create an admin interface to manage and verify scheme content.
+
+Do not invent eligibility rules, deadlines, or benefits.
+
+---
+
+# 15. FARM MANAGEMENT
+
+Create a farmer's personal farm management module.
+
+## My Farm
+
+- Farm name
+- Farm location
+- Land area
+- Soil type
+- Irrigation source
+- Farm details
+- Crop history
+
+## Crop Calendar
+
+- Sowing date
+- Expected harvest
+- Growth stage
+- Irrigation schedule
+- Fertilizer reminders
+- Farming activity reminders
+
+## Expense tracking
+
+Allow farmers to record:
+
+- Seeds
+- Fertilizer
+- Pesticides
+- Labour
+- Irrigation
+- Machinery
+- Transport
+- Other expenses
+
+## Income tracking
+
+Record:
+
+- Crop sold
+- Quantity
+- Sale price
+- Buyer
+- Sale date
+
+## Farm analytics
+
+Show:
+
+- Crop-wise expenses
+- Recorded revenue
+- Estimated profit
+- Crop comparisons
+- Monthly charts
+
+Clearly identify estimates versus actual recorded amounts.
+
+---
+
+# 16. NOTIFICATION CENTER
+
+Create a central notification system.
+
+Notifications for:
+
+- New enquiries
+- New offers
+- Offer acceptance
+- Order confirmation
+- Order cancellation
+- Weather alerts
+- Crop health alerts
+- Transport booking
+- Storage booking
+- Equipment booking
+- Scheme deadlines
+- Support updates
+
+Channels:
+
+- In-app notifications
+- SMS
+- WhatsApp
+- Email
+
+Allow users to control notification preferences.
+
+---
+
+# 17. FARMER SUPPORT CENTER
+
+Build a support center.
+
+Features:
+
+- FAQ
+- Hindi guides
+- Video tutorials
+- How-to guides
+- Contact support
+- WhatsApp support
+- Callback request
+- Complaint submission
+- Report fraud
+- Dispute assistance
+- Help with registration
+- Help with crop listings
+- Help finding buyers
+
+Create a simple interface for farmers who need human assistance.
+
+---
+
+# 18. FARMER PROFILE AND VERIFICATION
+
+Farmer profile:
+
+- Name
+- Mobile number
+- Profile picture
+- Village
+- Block
+- District
+- State
+- PIN code
+- Farming experience
+- Farm size
+- Crop interests
+- Preferred language
+- Profile verification
+
+Allow optional verification through appropriate methods.
+
+Avoid collecting Aadhaar or sensitive documents unless legally necessary and supported by a secure process.
+
+Display clear verification status:
+
+- Not verified
+- Pending verification
+- Verified
+- Rejected
+
+---
+
+# 19. SERVICE PROVIDER DASHBOARDS
+
+Create separate dashboards for:
+
+## Transport providers
+
+- Vehicle management
+- Bookings
+- Pricing
+- Availability
+- Customer details
+- Trip status
+- Earnings
+
+## Storage providers
+
+- Facility management
+- Capacity
+- Availability
+- Bookings
+- Pricing
+- Inventory
+
+## Equipment providers
+
+- Equipment inventory
+- Pricing
+- Rental calendar
+- Booking requests
+- Customer information
+- Rental status
+
+Service providers must be verified by admin before their services are shown as verified.
+
+---
+
+# 20. ADMIN PANEL
+
+Build a powerful admin dashboard.
+
+Dashboard metrics:
+
+- Total farmers
+- Active farmers
+- Buyers
+- Service providers
+- Transport providers
+- Storage providers
+- Equipment providers
+- Crop listings
+- Enquiries
+- Orders
+- Service bookings
+- AI usage
+- Complaints
+- Platform activity
+
+Admin sections:
+
+- User management
+- Farmer verification
+- Buyer verification
+- Provider verification
+- Crop listings
+- Marketplace
+- Crop categories
+- Market price data
+- Weather configuration
+- AI configuration
+- Transport services
+- Storage facilities
+- Equipment listings
+- Government schemes
+- Notifications
+- Complaints
+- Reports
+- Platform settings
+- Audit logs
+
+Allow admin to suspend accounts, investigate complaints, approve listings, and manage platform data.
+
+---
+
+# 21. DATABASE MODELS
+
+Design proper MongoDB schemas for:
+
+- User
+- FarmerProfile
+- Farm
+- CropListing
+- BuyerProfile
+- BuyerRequirement
+- Enquiry
+- Offer
+- Order
+- CropDiagnosis
+- ChatConversation
+- ChatMessage
+- WeatherAlert
+- MarketPrice
+- TransportProvider
+- Vehicle
+- TransportBooking
+- StorageProvider
+- StorageFacility
+- StorageBooking
+- EquipmentProvider
+- Equipment
+- EquipmentBooking
+- AgriculturalScheme
+- FarmActivity
+- FarmExpense
+- FarmIncome
+- Notification
+- Complaint
+- Review
+- SupportTicket
+- AuditLog
+
+Include:
+
+- Schema validation
+- Relationships
+- Indexes
+- Timestamps
+- Status enums
+- Pagination
+- Secure ownership rules
+
+---
+
+# 22. API ARCHITECTURE
+
+Create REST APIs under:
+
+/api/v1
+
+Include routes for:
+
+Authentication:
+
+- Register
+- Login
+- OTP verification
+- Logout
+- Current user
+
+Farmer:
+
+- Profile
+- Farms
+- Crop listings
+- Crop diagnoses
+- Farming activities
+- Expenses
+- Income
+
+Marketplace:
+
+- Crop search
+- Crop details
+- Enquiries
+- Offers
+- Buyer requirements
+- Orders
+
+AI:
+
+- Crop diagnosis
+- AI chat
+- AI recommendations
+
+Weather:
+
+- Current weather
+- Forecast
+- Alerts
+
+Market:
+
+- Prices
+- Price history
+- Market comparison
+
+Transport:
+
+- Providers
+- Vehicles
+- Search
+- Bookings
+
+Storage:
+
+- Providers
+- Facilities
+- Search
+- Bookings
+
+Equipment:
+
+- Providers
+- Equipment
+- Search
+- Bookings
+
+Financial assistance:
+
+- Schemes
+- Eligibility guidance
+- Assistance requests
+
+Notifications:
+
+- List
+- Mark read
+- Preferences
+
+Admin:
+
+- Dashboard
+- Users
+- Verification
+- Listings
+- Schemes
+- Market data
+- Reports
+- Complaints
+- Platform settings
+
+---
+
+# 23. FRONTEND PAGE STRUCTURE
+
+Public pages:
+
+- Home
+- About
+- How It Works
+- Marketplace
+- Market Prices
+- Government Schemes
+- Transport
+- Storage
+- Equipment Rentals
+- Login
+- Register
+- Contact
+- FAQ
+
+Farmer dashboard:
+
+- Overview
+- My Farm
+- Crop Listings
+- Add Crop
+- Buyer Enquiries
+- Offers
+- Orders
+- AI Crop Doctor
+- AI Kisan Assistant
+- Weather
+- Market Intelligence
+- Transport
+- Storage
+- Equipment Rentals
+- Loans and Insurance
+- Government Schemes
+- Crop Calendar
+- Farm Expenses
+- Farm Income
+- Notifications
+- Support
+- Profile
+- Settings
+
+Buyer dashboard:
+
+- Overview
+- Browse Crops
+- Saved Crops
+- Crop Requirements
+- Enquiries
+- Offers
+- Orders
+- Profile
+- Notifications
+
+Service provider dashboard:
+
+- Overview
+- My Services
+- Vehicles/Facilities/Equipment
+- Bookings
+- Availability
+- Pricing
+- Earnings
+- Profile
+- Notifications
+
+Admin dashboard:
+
+- Overview
+- Users
+- Farmers
+- Buyers
+- Service Providers
+- Crop Listings
+- Orders
+- Transport
+- Storage
+- Equipment
+- Market Prices
+- Government Schemes
+- AI Monitoring
+- Complaints
+- Reports
+- Settings
+
+---
+
+# 24. DESIGN THE FARMER DASHBOARD
+
+Make the farmer dashboard the most important screen.
+
+Dashboard design:
+
+Top:
+
+- Greeting: "नमस्ते, किसान जी"
+- Farmer name
+- Location
+- Weather
+- Notification bell
+- Language switcher
+
+Overview cards:
+
+- My Crops
+- Buyer Enquiries
+- Orders
+- Farm Expenses
+- Sales Recorded
+- Crop Health
+
+Quick services grid:
+
+- AI Crop Doctor
+- AI Kisan Assistant
+- Weather
+- Market Prices
+- Find Buyers
+- Transport
+- Storage
+- Equipment
+- Loans
+- Insurance
+- Government Schemes
+
+Lower dashboard:
+
+- Today's weather
+- Crop alerts
+- Nearby market prices
+- Buyer enquiries
+- Recent orders
+- Farming calendar
+- Recommended services
+- Recent activity
+
+Add a persistent floating AI Kisan Assistant.
+
+---
+
+# 25. SECURITY AND PRIVACY
+
+Implement:
+
+- Secure authentication
+- OTP expiration
+- Rate limiting
+- Role-based access control
+- Ownership verification
+- Input validation
+- Secure file uploads
+- File size limits
+- File type validation
+- XSS protection
+- Helmet
+- CORS restrictions
+- Secure cookies where applicable
+- Environment secrets
+- Database backups
+- Audit logging
+- Privacy policy
+- Data deletion request workflow
+
+Never expose API keys or secrets in frontend code.
+
+Never trust frontend calculations for prices, order amounts, quantities, or permissions.
+
+---
+
+# 26. REAL DATA AND API INTEGRATIONS
+
+Use real external APIs wherever possible.
+
+Weather:
+Integrate a weather provider.
+
+AI:
+Integrate Gemini or configurable AI provider.
+
+Maps:
+Integrate an appropriate map provider.
+
+Market data:
+Use official or verified mandi/market data sources where available.
+
+Notifications:
+Integrate SMS/WhatsApp providers where credentials and permissions are available.
+
+If an API is unavailable:
+
+- Build a proper integration-ready service.
+- Display "Data unavailable" or "Last updated."
+- Do not fabricate real-time information.
+- Clearly label demo data.
+- Allow admin to update data.
+
+---
+
+# 27. DEVELOPMENT PROCESS
+
+Do not attempt to create the entire application in one giant unstructured code response.
+
+Develop systematically.
+
+Phase 1:
+
+- Project setup
+- Folder architecture
+- UI design system
+- Database connection
+- Authentication
+- Role management
+
+Phase 2:
+
+- Farmer dashboard UI
+- Farmer profile
+- Farm management
+
+Phase 3:
+
+- Marketplace
+- Crop listings
+- Buyer enquiries
+- Offers
+- Orders
+
+Phase 4:
+
+- AI Crop Doctor
+- AI Kisan Assistant
+- Image uploads
+- Chat history
+
+Phase 5:
+
+- Weather
+- Market Intelligence
+
+Phase 6:
+
+- Transport
+- Storage
+- Equipment Rental
+
+Phase 7:
+
+- Loans
+- Insurance
+- Government schemes
+
+Phase 8:
+
+- Farm expenses
+- Farm income
+- Crop calendar
+- Notifications
+- Support
+
+Phase 9:
+
+- Buyer dashboard
+- Provider dashboards
+- Admin panel
+
+Phase 10:
+
+- Hindi and English translation
+- Security testing
+- API testing
+- Responsive testing
+- Deployment
+
+At the beginning, provide:
+
+1. Complete project architecture.
+2. Complete folder structure.
+3. Database schemas.
+4. API endpoint documentation.
+5. UI page structure.
+6. Design system.
+7. Implementation roadmap.
+
+Then implement the project phase by phase.
+
+For each phase provide:
+
+- Complete code
+- Exact filenames
+- Installation commands
+- Environment variable requirements
+- How to run
+- How to test
+- Expected results
+
+Do not skip required files.
+
+Do not provide pseudocode where complete implementation is expected.
+
+Do not leave fake buttons.
+
+Do not claim integrations work without testing.
+
+Build the application as a genuinely working platform.
+
+The final product should feel like a professional Indian agriculture technology startup application, with an exceptionally easy interface for farmers.
+
+# FINAL PRODUCT
+
+KisanOne must become a unified platform where farmers can:
+
+1. Manage their farm.
+2. Detect crop problems using AI.
+3. Get weather alerts.
+4. Find market prices.
+5. Sell crops to buyers.
+6. Negotiate offers.
+7. Track orders.
+8. Find transport.
+9. Book storage.
+10. Rent agricultural equipment.
+11. Discover loans.
+12. Discover insurance.
+13. Explore government schemes.
+14. Ask AI agricultural questions in Hindi or English.
+15. Track farming expenses and recorded income.
+16. Receive personalised farming assistance.
+
+Build a scalable architecture that starts in Bihar and can expand across India.
+
+Prioritize real farmer value, trust, simplicity, safety, and functionality over unnecessary animations or decorative features.

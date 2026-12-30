@@ -1,0 +1,6 @@
+{
+  "name": "KisanOne",
+  "description": "KisanOne – AI-Powered Smart Agriculture Platform for Indian farmers. Crop Doctor, AI Kisan Assistant, Weather Alerts, Mandi Prices, Marketplace, Transport, Storage, Equipment Rental, and Government Schemes.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
